@@ -1,0 +1,7 @@
+{
+  "name": "Prestige Immobilier",
+  "description": "Une plateforme immobilière de luxe offrant une expérience haut de gamme pour l'achat, la vente et l'estimation de biens d'exception.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
